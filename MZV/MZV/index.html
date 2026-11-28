@@ -4,15 +4,13 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>Manual da ZV-E10 · Black</title>
+    <title>Manual da ZV-E10</title>
 
-    <!-- 1. PRIORIDADE ZERO (LCP): Pré-carregamento da Capa do Vídeo (Hero) -->
-
-    <!-- VTurb: Otimização de carregamento (código oficial da Vturb) -->
+    <!-- VTurb: Otimização de carregamento (formato oficial da Vturb) -->
     <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
-    <link rel="preload" href="https://scripts.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/players/6ad91f95babbc7d7c40e7555/v4/player.js" as="script">
+    <link rel="preload" href="https://scripts.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/players/6967f439fc0e7a38b23cad29/v4/player.js" as="script">
     <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
-    <link rel="preload" href="https://cdn.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/6ad91f19a01ad8ac4e670fa7/main.m3u8" as="fetch">
+    <link rel="preload" href="https://cdn.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/69679d3a00d5e3895795dedf/main.m3u8" as="fetch">
     <link rel="dns-prefetch" href="https://cdn.converteai.net">
     <link rel="dns-prefetch" href="https://scripts.converteai.net">
     <link rel="dns-prefetch" href="https://images.converteai.net">
@@ -213,19 +211,6 @@
             .ea-grid{gap:.35rem !important;}
         }
 
-        .black-bar{position:relative;margin-top:-2rem;z-index:70;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;width:100%;padding:10px 16px;background:linear-gradient(90deg,#8f1d17,#c0281e 50%,#8f1d17);color:#fff4ec;font-size:13px;font-weight:500;text-align:center;letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 24px -10px rgba(192,40,30,.8);}
-        .black-bar strong{font-weight:800;}
-        a.btn-black-red[href]{background:linear-gradient(135deg,#d33a2c,#a3221a) !important;color:#fff4ec !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 2px rgba(0,0,0,.4),0 18px 50px -10px rgba(211,58,44,.75) !important;}
-        a.btn-black-red[href]:hover{filter:brightness(1.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 2px rgba(0,0,0,.4),0 22px 64px -8px rgba(211,58,44,.9) !important;}
-        .urgency-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(192,40,30,.14);color:#ff8a7a;border:1px solid rgba(248,113,113,.45);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;letter-spacing:.02em;}
-        .urgency-dot{width:8px;height:8px;border-radius:999px;background:#ef4444;box-shadow:0 0 0 0 rgba(239,68,68,.7);animation:urg 1.6s infinite;}
-        @keyframes urg{0%{box-shadow:0 0 0 0 rgba(239,68,68,.7)}70%{box-shadow:0 0 0 10px rgba(239,68,68,0)}100%{box-shadow:0 0 0 0 rgba(239,68,68,0)}}
-        @media (prefers-reduced-motion: reduce){.urgency-dot{animation:none;}}
-
-        .black-bar-tag{background:#fff4ec;color:#8f1d17;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:11px;padding:3px 9px;border-radius:999px;}
-        .black-bar:hover{filter:brightness(1.08);}
-        @media (max-width:640px){.black-bar{font-size:12px;gap:8px;padding:9px 12px;}.black-bar-sep{display:none;}.black-bar-sub{display:block;font-size:11px;opacity:.85;margin-top:1px;}.black-bar>svg{display:none;}}
-
         .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateY(110%);transition:transform .35s ease;background:rgba(20,18,17,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(230,176,122,.3);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:12px;}
         .sticky-cta.show{transform:none;}
         @media (min-width:768px){.sticky-cta{display:none;}}
@@ -249,10 +234,11 @@
             h1 { font-size: 4rem !important; line-height: 0.95 !important; }
         }
     </style>
+
     <!-- 3. VTURB DEFER: Carregamento sem bloqueio -->
     <script type="text/javascript">
         var s = document.createElement("script");
-        s.src = "https://scripts.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/players/6ad91f95babbc7d7c40e7555/v4/player.js";
+        s.src = "https://scripts.converteai.net/808eb86e-5343-4bb3-a93a-b5c65c959b16/players/6967f439fc0e7a38b23cad29/v4/player.js";
         s.async = true;
         document.head.appendChild(s);
     </script>
@@ -285,13 +271,6 @@
 </head>
 
 <body class="min-h-screen bg-zinc-50 flex flex-col items-center justify-center relative pt-8 pb-16">
-    <!-- Black: faixa vermelha no topo -->
-    <a href="#oferta" class="black-bar">
-        <span class="black-bar-tag">Black</span>
-        <span><strong>Menor preço do ano</strong><span class="black-bar-sep"> · </span><span class="black-bar-sub">pode acabar a qualquer momento</span></span>
-        <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-    </a>
-
 
     <!-- Glowing Orbs no Fundo -->
     <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -358,7 +337,7 @@
                 <!-- Vturb Video Element (Exatamente conforme exigido) -->
                 <div
                     class="relative w-full rounded-xl sm:rounded-2xl overflow-hidden shadow-lg border border-zinc-200/50 bg-black/5">
-                    <vturb-smartplayer id="vid-6ad91f95babbc7d7c40e7555"
+                    <vturb-smartplayer id="vid-6967f439fc0e7a38b23cad29"
                         style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
                 </div>
 
@@ -377,7 +356,6 @@
             </div>
         </div>
 
-        <div class="w-full">
         <!-- Seção de Depoimentos Scrollável (Logo abaixo do vídeo) -->
         <div>
         <div class="animate-fade-up delay-300 mt-16 sm:mt-20 relative" style="width:100vw;position:relative;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;overflow:hidden;">
@@ -495,8 +473,8 @@
         </div>
 
 <div class="w-full flex flex-col items-center px-4 mt-16 -mb-4">
-            <a href="#oferta" class="cta-btn group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden"><span>QUERO A BLACK DO MZV</span><svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
-            <p class="text-zinc-500 text-xs sm:text-sm font-medium mt-4 text-center">Black · 30% off no Pix · Acesso imediato</p>
+            <a href="#oferta" class="cta-btn group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden"><span>QUERO DOMINAR MINHA <span class="nw">ZV-E10</span></span><svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            <p class="text-zinc-500 text-xs sm:text-sm font-medium mt-4 text-center">Acesso imediato · 7 dias pra desistir sem motivo</p>
         </div>
         <section class="w-full flex flex-col items-center px-4 mt-24 mb-16">
 <div class="w-full max-w-4xl">
@@ -927,7 +905,7 @@
         </section>
 <div class="w-full flex flex-col items-center px-4 mb-24 -mt-6">
             <a href="#oferta" class="cta-btn group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden"><span>QUERO ENTRAR NO PROTOCOLO</span><svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
-            <p class="text-zinc-500 text-xs sm:text-sm font-medium mt-4 text-center">Black · <span class="nw">R$ 291,90</span> no Pix · Mark I e Mark II</p>
+            <p class="text-zinc-500 text-xs sm:text-sm font-medium mt-4 text-center">Mark I e Mark II · 7 módulos · 5 bônus</p>
         </div>
         <section class="w-full mt-10 mb-24 flex flex-col items-center">
 
@@ -1175,7 +1153,7 @@
 
             <div class="w-full max-w-3xl text-center px-4 mb-14 mx-auto">
  <p class="text-zinc-500 text-sm uppercase tracking-widest font-semibold mb-3">O investimento mais difícil você já fez</p>
- <p class="text-2xl md:text-3xl font-bold text-zinc-900 leading-snug">Agora falta <em class="emph text-gradient">usar de verdade</em> o que você já comprou. Na Black, o MZV sai por <span class="text-gradient"><span class="nw">R$ 291,90</span> no Pix</span>, menos de 6% do valor da câmera.</p></div>
+ <p class="text-2xl md:text-3xl font-bold text-zinc-900 leading-snug">Agora falta <em class="emph text-gradient">usar de verdade</em> o que você já comprou. O MZV custa <span class="text-gradient">12x de <span class="nw">R$ 41,75</span></span>, cerca de 8% do valor da câmera à vista.</p></div>
 
             <!-- Preço e Oferta Principal -->
             <div class="text-center w-full px-4 mb-16 relative">
@@ -1200,42 +1178,34 @@
                                 </div>
                             </span>
                         </div>
-                        <div class="flex items-center gap-3 flex-wrap justify-center gap-x-3 gap-y-0 text-zinc-400 font-medium opacity-70 mt-1">
-                            <span>Preço normal:</span>
-                            <span class="line-through nw">12x de <span class="nw">R$ 41,75</span> ou <span class="nw">R$ 417</span></span>
-                        </div>
                     </div>
 
                     <div
                         class="inline-flex items-center justify-center bg-orange-100 text-orange-600 px-6 py-2 rounded-full text-sm font-bold tracking-widest uppercase mb-8 pill-mobile shadow-sm border border-orange-200">
-                        Black · menor preço do ano
+                        Condição especial de hoje:
                     </div>
 
                     <div class="flex flex-col items-center mb-10">
                         <div class="flex items-start text-zinc-900 justify-center">
                             <span class="text-3xl font-bold mt-2 mr-2">12x de</span>
-                            <span class="text-6xl sm:text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-orange-400 to-orange-600 drop-shadow-sm"><span class="nw">R$30</span><span class="text-4xl sm:text-6xl">,13</span></span>
+                            <span
+                                class="text-6xl sm:text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-orange-400 to-orange-600 drop-shadow-sm"><span class="nw">R$41</span><span
+                                    class="text-4xl sm:text-6xl">,75</span></span>
                         </div>
-                        <p class="text-zinc-500 text-sm sm:text-base font-medium mt-2">ou <span class="nw">R$ 312,75</span> à vista no cartão</p>
                         <p
                             class="text-zinc-500 font-medium text-lg mt-4 w-full flex items-center justify-center gap-3 before:content-[''] before:h-px before:w-8 sm:before:w-16 before:bg-zinc-200 after:content-[''] after:h-px after:w-8 sm:after:w-16 after:bg-zinc-200">
-                            ou <strong class="text-zinc-800 nw"><span class="nw">R$ 291,90</span> no Pix</strong>
+                            ou <strong class="text-zinc-800 nw"><span class="nw">R$417</span> à vista</strong>
                         </p>
                     </div>
 
-                    <div class="mb-6 flex flex-col items-center gap-2">
-                        <span class="urgency-pill"><span class="urgency-dot"></span>Preço de Black · pode acabar a qualquer momento</span>
-                        <p class="text-zinc-500 text-xs sm:text-sm font-medium">Quando a Black acabar, o preço volta para <span class="nw"><span class="nw">R$ 417.</span></span></p>
-                    </div>
-
                     <!-- Botão de Venda -->
-                    <a href="https://go.rodrigobaiao.com/pay/mzv-black"
-                        class="btn-black-red group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden">
+                    <a href="https://go.rodrigobaiao.com/pay/a33f6707-634f-4e5d-8846-26b5b767ad0d"
+                        class="group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden">
                         <!-- Shine effect -->
                         <div
                             class="absolute inset-0 -translate-x-full group-hover:animate-shine bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-12">
                         </div>
-                        <span>QUERO APROVEITAR A BLACK</span>
+                        <span>QUERO DOMINAR MINHA <span class="nw">ZV-E10</span> AGORA</span>
                         <svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none"
                             stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
@@ -1462,7 +1432,7 @@
                         <div
                             class="faq-content overflow-hidden max-h-0 transition-all duration-500 ease-in-out opacity-0">
                             <div class="pb-5 px-2 sm:px-4 text-zinc-600 text-sm leading-relaxed">
-                                Na Black, o melhor preço é no Pix: <span class="nw">R$ 291,90.</span> No cartão, <span class="nw">R$ 312,75</span> à vista ou 12x de <span class="nw">R$ 30,13</span> (com juros da operadora).
+                                Pix e cartão de crédito em até 12x.
                             </div>
                         </div>
                     </div>
@@ -1519,20 +1489,17 @@
         </section> <!-- Fim FAQ -->
 <section id="cta-final" class="w-full flex flex-col items-center px-4 pb-24 pt-4">
             <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-3 text-center">Sua <span class="nw">ZV-E10</span> já é boa. <em class="emph text-gradient">Falta só configurar.</em></h2>
-            <p class="text-zinc-500 text-sm md:text-base font-medium text-center mb-8">Black: <span class="nw">R$ 291,90</span> no Pix, ou 12x de <span class="nw">R$ 30,13</span> no cartão.</p>
-            <a href="https://go.rodrigobaiao.com/pay/mzv-black" class="group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden"><span>QUERO APROVEITAR A BLACK</span><svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
+            <p class="text-zinc-500 text-sm md:text-base font-medium text-center mb-8">12x de <span class="nw">R$ 41,75</span> ou <span class="nw">R$ 417</span> à vista.</p>
+            <a href="https://go.rodrigobaiao.com/pay/a33f6707-634f-4e5d-8846-26b5b767ad0d" class="group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 py-5 sm:py-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-[length:200%_auto] text-white rounded-full font-bold text-lg sm:text-xl tracking-wide shadow-xl shadow-orange-500/40 hover:shadow-orange-500/60 hover:-translate-y-1 transition-all duration-300 animate-pulse-slow overflow-hidden"><span>QUERO DOMINAR MINHA <span class="nw">ZV-E10</span> AGORA</span><svg class="w-6 h-6 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg></a>
             <p class="text-zinc-500 text-xs sm:text-sm font-medium mt-4 text-center"><span class="text-orange-400 font-semibold">7 dias</span> pra desistir sem motivo · <span class="text-orange-400 font-semibold">30 dias</span> de garantia de resultado</p>
         </section>
 
         </div>
-        </div>
     </main>
     <!-- barra fixa (celular) -->
-    <div>
     <div id="sticky-cta" class="sticky-cta" aria-hidden="true">
-        <div class="leading-tight"><p class="text-[10px] font-semibold uppercase tracking-widest text-zinc-500">Black · 30% off no Pix</p><p class="text-base font-extrabold text-gradient"><span class="nw">R$ 291,90</span> no Pix</p></div>
-        <a href="#oferta" class="cta-btn inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold" style="background:linear-gradient(135deg,#e6b07a,#c48a55);color:#2a1f16;box-shadow:0 10px 30px -10px rgba(212,149,93,.8)">Quero a Black <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-    </div>
+        <div class="leading-tight"><p class="text-[10px] font-semibold uppercase tracking-widest text-zinc-500">Protocolo <span class="nw">ZV-E10</span></p><p class="text-base font-extrabold text-gradient">12x de <span class="nw">R$ 41,75</span></p></div>
+        <a href="#oferta" class="cta-btn inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-bold" style="background:linear-gradient(135deg,#e6b07a,#c48a55);color:#2a1f16;box-shadow:0 10px 30px -10px rgba(212,149,93,.8)">Quero dominar <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
     </div>
     <script>
     (function(){var bar=document.getElementById('sticky-cta');if(!bar)return;var hide=false,past=false;
@@ -1543,7 +1510,7 @@
     ['oferta','cta-final'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});}
     window.addEventListener('resize',upd);})();
     </script>
-    <footer style="margin-top:3rem" class="relative z-10 w-full px-4 pb-12 flex flex-col items-center text-center">
+    <footer class="relative z-10 w-full px-4 pb-12 -mt-6 flex flex-col items-center text-center">
         <img class="logo-ds mb-5" src="assets/ds/logo-horizontal-claro.png" alt="Rodrigo Baião" width="90" height="24" loading="lazy" />
         <p class="text-xs text-zinc-500 leading-relaxed">© 2026 por Rodrigo Baião<br>44.997.331/0001-13 - FICTUS CONTENT PRODUCOES LTDA</p>
         <p class="text-[11px] text-zinc-500 leading-relaxed max-w-2xl mt-5 opacity-80">Aviso legal: este site não faz parte do site do Facebook ou Facebook Inc. Além disso, este site NÃO é endossado pelo Facebook de forma alguma. FACEBOOK é uma marca comercial da FACEBOOK, Inc. Todas as informações dos visitantes, como nome e e-mail, são protegidas e não serão compartilhadas, divulgadas ou vendidas para terceiros.</p>
