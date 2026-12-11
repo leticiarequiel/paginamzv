@@ -5,8 +5,8 @@
   "redirects": [
     {
       "source": "/yt",
-      "destination": "https://go.rodrigobaiao.com/campaign/mzv-yt",
-      "permanent": true
+      "destination": "https://mzve10.rodrigobaiao.com/?utm_source=youtube&utm_medium=video&utm_campaign=organico",
+      "permanent": false
     }
   ]
 }
