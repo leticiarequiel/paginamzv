@@ -248,6 +248,25 @@
 <link rel="preload" href="assets/ds/fonts/Poppins-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/ds/fonts/Merriweather-Italic-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/mzv.css">
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1488720372069713');
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent');
+    </script>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1488720372069713&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
 </head>
 
 <body class="min-h-screen bg-zinc-50 flex flex-col items-center justify-center relative pt-8 pb-16">
@@ -1634,6 +1653,39 @@
             }, 3000); // 3 segundos para scripts secundários
         });
     </script>
+<!-- Rastreamento: leva a origem do anúncio (utm_* e fbclid) até o checkout da Guru.
+     Guarda a última origem por 7 dias. Só acrescenta: não apaga parâmetros que já estão no link (ex.: os do VTurb). -->
+<script>
+(function(){
+  var CHAVES=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','fbclid'];
+  var GUARDA='rb_origem', DIAS=7, CHECKOUT='go.rodrigobaiao.com/pay/';
+  var url=new URLSearchParams(location.search), nova={}, temNova=false, salva=null;
+  CHAVES.forEach(function(k){var v=url.get(k); if(v){nova[k]=v; temNova=true;}});
+  try{salva=JSON.parse(localStorage.getItem(GUARDA)||'null');}catch(e){}
+  if(temNova){salva={p:nova,t:Date.now()}; try{localStorage.setItem(GUARDA,JSON.stringify(salva));}catch(e){}}
+  else if(salva&&(!salva.t||Date.now()-salva.t>DIAS*864e5)){salva=null; try{localStorage.removeItem(GUARDA);}catch(e){}}
+  var origem=salva&&salva.p?salva.p:{};
+  if(!Object.keys(origem).length) return;
+  function marcar(a){
+    if(!a||!a.href||a.href.indexOf(CHECKOUT)<0) return;
+    try{
+      var u=new URL(a.href);
+      Object.keys(origem).forEach(function(k){ if(!u.searchParams.has(k)) u.searchParams.set(k,origem[k]); });
+      if(u.href!==a.href) a.href=u.href;
+    }catch(e){}
+  }
+  function marcarTodos(raiz){ (raiz||document).querySelectorAll('a[href*="'+CHECKOUT+'"]').forEach(marcar); }
+  marcarTodos();
+  document.addEventListener('DOMContentLoaded',function(){marcarTodos();});
+  /* botões que aparecem depois (ex.: botão do vídeo do VTurb) são marcados na hora do clique */
+  ['pointerdown','click'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      var c=e.composedPath?e.composedPath():[e.target];
+      for(var i=0;i<c.length;i++){ if(c[i].tagName==='A'){marcar(c[i]);break;} }
+    },true);
+  });
+})();
+</script>
 </body>
 
 </html>
